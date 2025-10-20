@@ -26,8 +26,8 @@ cd math-problem-generator
 1. Go to [https://supabase.com](https://supabase.com) and create a free account
 2. Create a new project
 3. Go to Settings → API to find your:
-   - Project URL (starts with `https://`)
-   - Anon/Public Key
+   - Project URL (starts with `https://`) https://youwwvznwsooxlzibnri.supabase.co
+   - Anon/Public Key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlvdXd3dnpud3Nvb3hsemlibnJpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjA5MTE1ODgsImV4cCI6MjA3NjQ4NzU4OH0.MPQ9HCbpX2LOkbW8pxlcns9j7fASsYmLF1-M9V-hPt0
 
 ### 3. Set Up Database Tables
 
